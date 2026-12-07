@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CrossPointe Dental Marketing Scan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: warm, confident advisor; facts first, kind to the practice
+   IDEA: an owner insight sheet, the kind a consultant slides across the desk
+   PICTURE: strength tiles up top, then a review-count bar race against neighbors
+   COLOUR and TYPE: Elevate palette (navy numbers, green good, soft red to fix), Poppins
+   LAYOUT: one white sheet, sections stacked, cards centered and top aligned */
+:root{color-scheme:light dark;
+  --bg:light-dark(#F6F4F4,#1F1D1D);--sheet:light-dark(#fff,#262323);--soft:light-dark(#F6F4F4,#2E2A2A);--line:light-dark(#E3DFDF,#3D3939);
+  --ink:light-dark(#514C4D,#F2EFEF);--muted:light-dark(#6E6565,#B9B1B0);--num:light-dark(#1E2A55,#E6EAF8);
+  --good:light-dark(#EDF2E2,#24311A);--good-ink:light-dark(#466715,#A7CC6A);
+  --bad:light-dark(#FBEBE9,#3A201D);--bad-ink:light-dark(#A3261B,#F2A79F);--bad-bar:light-dark(#D9534A,#E07A72);
+  --warn:light-dark(#FFF2DF,#3A2C17);--warn-ink:light-dark(#8A4B00,#F2C27D);
+  --own:light-dark(#347CC8,#6FA7E6);--orange:#F68712;--blue:#1BB6F1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Poppins","Helvetica Neue",Arial,sans-serif;overflow-x:clip;padding:28px max(16px,4vw) 56px}
+a{color:var(--own);text-underline-offset:2px}
+.wrap{max-width:980px;margin:0 auto}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:24px;padding:36px clamp(18px,4vw,44px);display:grid;gap:40px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-start}
+.brand{font-weight:700;font-size:20px;line-height:1.1}
+.brand i{font-style:normal;background:linear-gradient(90deg,var(--orange),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand span{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:4px}
+.meta{text-align:right;font-size:13px;color:var(--muted)}
+h1{font-size:clamp(26px,3.6vw,36px);line-height:1.15;font-weight:700;margin:0;text-wrap:balance}
+.lede{font-size:clamp(17px,2.2vw,20px);line-height:1.45;margin:12px 0 0;max-width:40em}
+h2{font-size:21px;font-weight:600;margin:0}
+.h2sub{margin:2px 0 0;color:var(--muted);font-size:14px}
+section{display:grid;gap:16px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:18px 14px;display:grid;gap:4px;align-content:start;text-align:center;background:var(--good)}
+.tile .v{font-size:clamp(24px,3vw,30px);font-weight:700;color:var(--num);line-height:1.1;font-variant-numeric:tabular-nums}
+.tile .k{font-size:14px;font-weight:600}
+.tile .d{font-size:13px;color:var(--muted);line-height:1.45}
+.gaps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gap{border-radius:18px;padding:20px 18px;background:var(--soft);display:grid;gap:8px;align-content:start;text-align:center}
+.gap .n{width:34px;height:34px;border-radius:50%;background:var(--num);color:var(--sheet);font-weight:700;display:grid;place-items:center;margin:0 auto}
+.gap h3{margin:0;font-size:17px;line-height:1.3}
+.gap .big{font-size:28px;font-weight:700;color:var(--bad-ink);line-height:1.1}
+.gap p{margin:0;font-size:14px}
+.gap .fix{font-size:13.5px;color:var(--good-ink);font-weight:500}
+.race{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:14px}
+.row .nm{font-weight:500}
+.row .bar{height:14px;border-radius:999px;background:var(--soft);position:relative}
+.row .bar i{position:absolute;inset:0 auto 0 0;border-radius:999px;background:var(--muted);opacity:.45}
+.row.you .bar i{background:var(--own);opacity:1}
+.row.you .nm{font-weight:700;color:var(--own)}
+.row .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:12px;font-weight:600;color:var(--muted);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 12px;border-radius:999px;white-space:nowrap;text-align:center}
+.t-good{background:var(--good);color:var(--good-ink)}.t-warn{background:var(--warn);color:var(--warn-ink)}.t-bad{background:var(--bad);color:var(--bad-ink)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:6px;align-content:start;text-align:center}
+.card b{font-size:15px}.card p{margin:0;font-size:13.5px;color:var(--muted)}
+.note{background:var(--soft);border-radius:16px;padding:16px 18px;font-size:14px;margin:0}
+ol.fix{margin:0;padding-left:1.4em;display:grid;gap:8px}
+.foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;display:grid;gap:6px}
+.foot p{margin:0}
+@media(max-width:820px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.gaps,.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.meta{text-align:left}.row{grid-template-columns:minmax(0,1fr) 6.5em}.row .bar{grid-column:1/-1;order:3}
+  table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--muted);font-size:12px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap"><div class="sheet">
+
+<div class="top">
+  <div class="brand"><img src="/assets/img/logo-color.png" alt="Elevate Practices" style="height:56px;width:auto;display:block"><span>Marketing scan</span></div>
+  <div class="meta">Prepared for Dr. Damon Swenson<br>Checked December 7, 2026</div>
+</div>
+
+<section>
+  <h1>CrossPointe Dental has a great reputation. A few fixes could turn more online visitors into booked patients.</h1>
+  <p class="lede">Your patients clearly love you, and your new website gives Google everything it needs. The biggest openings are in how easy it is to book, how many reviews people see next to your name, and how fast the site loads on a phone.</p>
+</section>
+
+<section>
+  <div><h2>What's already working</h2><p class="h2sub">These are real strengths to build on.</p></div>
+  <div class="tiles">
+    <div class="tile"><div class="v">4.7 ★</div><div class="k">Google rating</div><div class="d">From 79 reviews</div></div>
+    <div class="tile"><div class="v">#6</div><div class="k">"dentist Orem Utah"</div><div class="d">About 480 searches a month</div></div>
+    <div class="tile"><div class="v">100</div><div class="k">Easy for Google to read</div><div class="d">Google's own score, out of 100</div></div>
+    <div class="tile"><div class="v">100</div><div class="k">Easy for everyone to use</div><div class="d">Google's accessibility score, out of 100</div></div>
+  </div>
+  <p class="note">Patients can also tap your phone number to call from anywhere on the site, and 98% of the 29 people who reviewed you on Facebook recommend you.</p>
+</section>
+
+<section>
+  <div><h2>Your three biggest opportunities</h2><p class="h2sub">Each one affects how many people who find you end up in your chair.</p></div>
+  <div class="gaps">
+    <div class="gap"><div class="n">1</div><h3>Make it easy to request a visit</h3><div class="big">Callback only</div>
+      <p>"Request Appointment" asks for a preferred time and then waits for the office to call back. It offers times from 7 AM to 7:30 PM, including Wednesdays when you're closed, and the home page form has no phone field. New patient forms say "Check back soon."</p>
+      <p class="fix">Ask for a mobile number, text patients back to set a time and put new patient forms online.</p></div>
+    <div class="gap"><div class="n">2</div><h3>Catch up on Google reviews</h3><div class="big">79 vs 859</div>
+      <p>Your rating is strong, but nearby offices show far more reviews. Stonehaven Dental, two blocks up State Street, has 847. Many people pick the office with more reviews when ratings look close.</p>
+      <p class="fix">Send each happy patient a review request by text after their visit.</p></div>
+    <div class="gap"><div class="n">3</div><h3>Speed up the site on phones</h3><div class="big">7.0 seconds</div>
+      <p>That's how long the main image takes to appear in <a href="https://pagespeed.web.dev/analysis/https-www-utahvalleydentalcare-com/oi6z8ultt0y6vkz8ld2e0u?form_factor=mobile">Google's phone speed test</a>, which scores the site 72 out of 100. Google suggests 2.5 seconds or less. The page weighs about 2.9 MB.</p>
+      <p class="fix">Compress the images and remove about 679 KB of code the page doesn't use.</p></div>
+  </div>
+</section>
+
+<section>
+  <div><h2>How you compare on Google reviews</h2><p class="h2sub">Top dental offices in a Google Maps search for "dentist Orem UT"</p></div>
+  <div class="race" id="race"></div>
+</section>
+
+<section>
+  <div><h2>Everything we checked</h2><p class="h2sub">On utahvalleydentalcare.com, as a new patient would see it</p></div>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Area</th><th>What we found</th><th>Status</th></tr></thead>
+    <tbody id="checks"></tbody>
+  </table></div>
+</section>
+
+<section>
+  <div><h2>Your social media</h2><p class="h2sub">Here's what we found under the CrossPointe Dental name</p></div>
+  <div class="cards">
+    <div class="card"><span class="tag t-good">Active</span><b>Facebook</b><p>Your <a href="https://www.facebook.com/CrossPointeDental">Facebook page</a> has 331 followers. The latest post we could see was a profile picture update on December 3, 2026.</p></div>
+    <div class="card"><span class="tag t-warn">Empty</span><b>YouTube</b><p>Your <a href="https://www.youtube.com/@crosspointedental1832">YouTube channel</a> has been open since 2017 but has no videos yet.</p></div>
+    <div class="card"><span class="tag t-bad">Broken link</span><b>X (Twitter)</b><p>The X link in your website footer goes to an account that no longer exists.</p></div>
+    <div class="card"><span class="tag t-bad">Not found</span><b>Instagram</b><p>We didn't find an Instagram account for the practice, and the website doesn't link to one.</p></div>
+    <div class="card"><span class="tag t-warn">Not checked</span><b>Yelp and Nextdoor</b><p>Both list CrossPointe Dental. We didn't review those pages.</p></div>
+    <div class="card"><span class="tag t-warn">Worth a look</span><b>Two names</b><p>The web address says "Utah Valley Dental Care," while every profile says "CrossPointe Dental." That split may make the practice harder to find.</p></div>
+  </div>
+</section>
+
+<section>
+  <div><h2>Where we'd start</h2><p class="h2sub">The quickest wins first</p></div>
+  <ol class="fix">
+    <li>Fix the Friday hours on the Contact page and remove the broken X link.</li>
+    <li>Point "Read More Reviews" to your Google profile, and start asking every happy patient for a review.</li>
+    <li>Put new patient forms online, and add a phone field to the home page form.</li>
+    <li>Text patients back soon after they request a visit, so they can pick a time without waiting for a call.</li>
+    <li>Compress images and trim unused code so the site loads faster on phones.</li>
+    <li>Start posting on Instagram and Facebook each week, and consider a Spanish page.</li>
+  </ol>
+  <p class="note">Elevate Practices helps dental offices with each of these, from booking and review requests to social media. We'd be glad to walk through any of them with you.</p>
+</section>
+
+<div class="foot">
+  <p>How we checked: we visited the website on December 7, 2026, ran <a href="https://pagespeed.web.dev/analysis/https-www-utahvalleydentalcare-com/oi6z8ultt0y6vkz8ld2e0u?form_factor=mobile">Google's phone speed test</a> that day, and read ratings from Google Maps. Search rankings and visit counts are Semrush's current estimates. Language figures come from the <a href="https://www.census.gov/quickfacts/fact/table/oremcityutah/SBO030217">U.S. Census Bureau's QuickFacts for Orem</a>.</p>
+  <p>Numbers on websites and profiles change often, so a few of these may look different by the time you read this.</p>
+</div>
+
+</div></div>
+<script>
+{
+const comp=[["Canyon Dental",4.9,859],["Stonehaven Dental",4.9,847],["Orem Family Dental",5.0,720],["Family Legacy Dental",4.8,701],["Rogers Family Dental",4.9,354],["CrossPointe Dental (you)",4.7,79,1]];
+const max=Math.max(...comp.map(c=>c[2]));
+document.getElementById("race").innerHTML=comp.map(([n,r,c,y])=>`<div class="row${y?" you":""}"><div class="nm">${n}</div><div class="bar"><i style="width:${(c/max*100).toFixed(1)}%"></i></div><div class="r">${r.toFixed(1)} ★ · ${c}</div></div>`).join("");
+const checks=[
+ ["Online booking","A request form with a callback. It offers times outside office hours, including Wednesdays.","warn","Needs work"],
+ ["Home page form","Asks for name, email and notes, with no phone field.","warn","Needs work"],
+ ["Tap to call","Your number is tappable in the header, page and footer.","good","Good"],
+ ["New patient forms","The Patient Forms page says \"Check back soon.\"","bad","Missing"],
+ ["Membership plan","A home page link mentions membership plans, but the page it opens doesn't describe one.","bad","Missing"],
+ ["Insurance","No insurance plans are listed. CareCredit, cash, checks and cards are.","warn","Add detail"],
+ ["Reviews on the site","Six five-star reviews show, but \"Read More Reviews\" opens the Contact page instead of Google.","warn","Needs work"],
+ ["Special offers","The Special Offers page says \"Check back soon.\"","warn","Empty"],
+ ["Online payments","\"Make a Payment\" opens the Contact page, which has no way to pay.","warn","Needs work"],
+ ["Office hours","The Contact page lists Friday 8 to 5. The footer and Google list Friday 8 to 2.","bad","Fix"],
+ ["Spanish","We didn't find any Spanish pages. About 22% of Orem residents speak a language other than English at home, and Stonehaven Dental notes Spanish-speaking staff on Google.","warn","Opportunity"],
+ ["Phone speed","Scores 72 out of 100. The main image appears after 7.0 seconds.","warn","Needs work"],
+ ["Google search","Appears for about 146 searches and gets an estimated 59 visits a month from Google. #6 for \"dentist Orem Utah\" and #4 for \"Orem pediatric dentistry.\"","good","Good start"],
+ ["Review replies","We didn't check how often the office replies to Google reviews.","warn","Not checked"]];
+const cls={good:"t-good",warn:"t-warn",bad:"t-bad"};
+document.getElementById("checks").innerHTML=checks.map(([a,f,s,l])=>`<tr><td>${a}</td><td>${f}</td><td><span class="tag ${cls[s]}">${l}</span></td></tr>`).join("");
+}
+</script>
+</body>
+</html>
