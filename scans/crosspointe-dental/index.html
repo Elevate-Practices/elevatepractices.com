@@ -87,7 +87,7 @@ ol.fix{margin:0;padding-left:1.4em;display:grid;gap:8px}
 
 <section>
   <h1>CrossPointe Dental has a great reputation. A few fixes could turn more online visitors into booked patients.</h1>
-  <p class="lede">Your patients clearly love you, and your new website gives Google everything it needs. The biggest openings are in how easy it is to book, how many reviews people see next to your name, and how fast the site loads on a phone.</p>
+  <p class="lede">Your patients clearly love you, and your new website gives Google everything it needs. The biggest openings are in the new patient steps, how many reviews people see next to your name, and how fast the site loads on a phone.</p>
 </section>
 
 <section>
@@ -98,15 +98,15 @@ ol.fix{margin:0;padding-left:1.4em;display:grid;gap:8px}
     <div class="tile"><div class="v">100</div><div class="k">Easy for Google to read</div><div class="d">Google's own score, out of 100</div></div>
     <div class="tile"><div class="v">100</div><div class="k">Easy for everyone to use</div><div class="d">Google's accessibility score, out of 100</div></div>
   </div>
-  <p class="note">Patients can also tap your phone number to call from anywhere on the site, and 98% of the 29 people who reviewed you on Facebook recommend you.</p>
+  <p class="note">Patients can request a visit and choose a text reply, tap your phone number to call from anywhere on the site, and 98% of the 29 people who reviewed you on Facebook recommend you.</p>
 </section>
 
 <section>
   <div><h2>Your three biggest opportunities</h2><p class="h2sub">Each one affects how many people who find you end up in your chair.</p></div>
   <div class="gaps">
-    <div class="gap"><div class="n">1</div><h3>Make it easy to request a visit</h3><div class="big">Callback only</div>
-      <p>"Request Appointment" asks for a preferred time and then waits for the office to call back. It offers times from 7 AM to 7:30 PM, including Wednesdays when you're closed, and the home page form has no phone field. New patient forms say "Check back soon."</p>
-      <p class="fix">Ask for a mobile number, text patients back to set a time and put new patient forms online.</p></div>
+    <div class="gap"><div class="n">1</div><h3>Finish the new patient path</h3><div class="big">2 gaps</div>
+      <p>Your "Request Appointment" form works well: it asks for a phone number, lets patients choose a text reply and only offers times when you're open. Two pieces may still slow new patients down. The home page form has no phone field, and the Patient Forms page says "Check back soon."</p>
+      <p class="fix">Add a phone field to the home page form, put new patient forms online and aim to text back soon after each request.</p></div>
     <div class="gap"><div class="n">2</div><h3>Catch up on Google reviews</h3><div class="big">79 vs 859</div>
       <p>Your rating is strong, but nearby offices show far more reviews. Stonehaven Dental, two blocks up State Street, has 847. Many people pick the office with more reviews when ratings look close.</p>
       <p class="fix">Send each happy patient a review request by text after their visit.</p></div>
@@ -147,7 +147,7 @@ ol.fix{margin:0;padding-left:1.4em;display:grid;gap:8px}
     <li>Fix the Friday hours on the Contact page and remove the broken X link.</li>
     <li>Point "Read More Reviews" to your Google profile, and start asking every happy patient for a review.</li>
     <li>Put new patient forms online, and add a phone field to the home page form.</li>
-    <li>Text patients back soon after they request a visit, so they can pick a time without waiting for a call.</li>
+    <li>Aim to text back soon after each appointment request, while the patient is still deciding.</li>
     <li>Compress images and trim unused code so the site loads faster on phones.</li>
     <li>Start posting on Instagram and Facebook each week, and consider a Spanish page.</li>
   </ol>
@@ -166,7 +166,7 @@ const comp=[["Canyon Dental",4.9,859],["Stonehaven Dental",4.9,847],["Orem Famil
 const max=Math.max(...comp.map(c=>c[2]));
 document.getElementById("race").innerHTML=comp.map(([n,r,c,y])=>`<div class="row${y?" you":""}"><div class="nm">${n}</div><div class="bar"><i style="width:${(c/max*100).toFixed(1)}%"></i></div><div class="r">${r.toFixed(1)} ★ · ${c}</div></div>`).join("");
 const checks=[
- ["Online booking","A request form with a callback. It offers times outside office hours, including Wednesdays.","warn","Needs work"],
+ ["Appointment requests","A request form that asks for a phone number, offers a text reply and only shows times when you're open.","good","Good"],
  ["Home page form","Asks for name, email and notes, with no phone field.","warn","Needs work"],
  ["Tap to call","Your number is tappable in the header, page and footer.","good","Good"],
  ["New patient forms","The Patient Forms page says \"Check back soon.\"","bad","Missing"],
